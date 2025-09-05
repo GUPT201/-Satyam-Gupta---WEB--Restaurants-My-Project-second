@@ -1,0 +1,681 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spice Garden - Authentic Indian Cuisine</title>
+    <link rel="stylesheet" href="public/indian-food-style.css">
+      <!-- Removed missing style.css reference to fix 404 error -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <script src="public/script.js" defer></script>
+    <script src="public/cart.js" defer></script>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <button class="menu-toggle" aria-label="Open menu">
+            <i class="fas fa-bars"></i>
+        </button>
+        <ul>
+            <li><a href="#home" class="active"><i class="fas fa-home"></i> Home</a></li>
+            <li><a href="#featured"><i class="fas fa-star"></i> Featured</a></li>
+            <li><a href="#snack"><i class="fas fa-utensils"></i> Appetizers</a></li>
+            <li><a href="#main-courses"><i class="fas fa-carrot"></i> Main Courses</a></li>
+            <li><a href="#breads"><i class="fas fa-bread-slice"></i> Breads</a></li>
+            <li><a href="#rice-dishes"><i class="fas fa-utensil-spoon"></i> Rice Dishes</a></li>
+            <li><a href="#desserts"><i class="fas fa-ice-cream"></i> Desserts</a></li>
+            <li><a href="#drinks"><i class="fas fa-glass-martini-alt"></i> Drinks</a></li>
+            <li><a href="#contact"><i class="fas fa-envelope"></i> Contact</a></li>
+        </ul>
+        <!-- Cart Icon -->
+        <div class="cart-icon" onclick="showCart()">
+            <i class="fas fa-shopping-cart"></i>
+            <span id="cart-count" class="cart-count">0</span>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Welcome to Spice Garden</h1>
+            <p>Experience the authentic flavors of India</p>
+            <p class="hero-subtitle">Traditional recipes passed down through generations</p>
+            <a href="#menu" class="btn">Explore Our Menu</a>
+        </div>
+    </section>
+
+    <!-- Featured Dishes Section -->
+    <section id="featured" class="menu-category">
+        <h2 class="section-title">Chef's Specials</h2>
+        <div class="menu-cards">
+            <div class="menu-card">
+                <img src="image/Samosa.jpeg" alt="Samosa" class="menu-card-img">
+                <div class="menu-card-body">
+                    <h4 class="menu-card-title">Samosa</h4>
+                    <p class="menu-card-desc">Crispy pastry filled with spiced potatoes and peas - Our signature starter</p>
+                    <p class="menu-card-price">$5.99</p>
+                    <button class="add-to-cart-btn">Add to Order</button>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="image/Butter Chicken.jpeg" alt="Butter Chicken" class="menu-card-img">
+                <div class="menu-card-body">
+                    <h4 class="menu-card-title">Butter Chicken</h4>
+                    <p class="menu-card-desc">Tender chicken in rich tomato and butter gravy - Most popular dish</p>
+                    <p class="menu-card-price">$16.99</p>
+                    <button class="add-to-cart-btn">Add to Order</button>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="image/Gulab%20Jamun.jpeg" alt="Gulab Jamun" class="menu-card-img">
+                <div class="menu-card-body">
+                    <h4 class="menu-card-title">Gulab Jamun</h4>
+                    <p class="menu-card-desc">Soft milk balls in sugar syrup - Perfect ending to your meal</p>
+                    <p class="menu-card-price">$6.99</p>
+                    <button class="add-to-cart-btn">Add to Order</button>
+                </div>
+            </div>
+            <div class="menu-card">
+                <img src="image/chicken Biriyani.jpeg" alt="Chicken Biryani" class="menu-card-img">
+                <div class="menu-card-body">
+                    <h4 class="menu-card-title">Chicken Biryani</h4>
+                    <p class="menu-card-desc">Fragrant rice with chicken and spices - Aromatic masterpiece</p>
+                    <p class="menu-card-price">$14.99</p>
+                    <button class="add-to-cart-btn">Add to Order</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu">
+        <h2 class="section-title">Our Complete Indian Menu</h2>
+
+        <!-- Appetizers -->
+        <div id="snack" class="menu-category">
+            <h3 class="category-title"><i class="fas fa-utensils"></i>  Starters snacks</h3>
+            <div class="menu-cards">
+                <div class="menu-card">
+                    <img src="image/Samosa.jpeg" alt="Samosa " class="menu-card-img samosa">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Samosa</h4>
+                        <p class="menu-card-desc">Crispy pastry filled with spiced potatoes and peas</p>
+                        <p class="menu-card-price">$5.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                </div>
+                </div>
+                <div class="menu-card">
+                    <img src="image/Paneer_Tikka_Roll.jpeg" alt="Paneer Tikka Roll" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Paneer Tikka Roll</h4>
+                        <p class="menu-card-desc">Grilled cottage cheese marinated in spices</p>
+                        <p class="menu-card-price">$8.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                   <div class="menu-card">
+                    <img src="image/paneer_Cheese_Vada_pav.jpeg" alt="Paneer Cheese Vada Pav" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Paneer Cheese Vada Pav</h4>
+                        <p class="menu-card-desc">Paneer Cheese Vada pav or Grated cheese Wada Pao, cheese marinated in spices</p>
+                        <p class="menu-card-price">$8.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                       <div class="menu-card">
+                       <img src="image/dosa_sambar_chutney.jpeg" alt="Masala Dosa" class="menu-card-img">
+                        <div class="menu-card-body">
+                            <h4 class="menu-card-title">Masala Dosa</h4>
+                            <p class="menu-card-desc">A crispy South Indian crepe made from rice and lentil batter, served with sambar and coconut chutneys.</p>
+                            <p class="menu-card-price">$8.99</p>
+                            <button class="add-to-cart-btn">Add to Order</button>
+                        </div>
+                </div>
+                <div class="menu-card">
+                           <img src="image/pani_puri.jpeg" alt="Pani Puri" class="menu-card-img">
+                            <div class="menu-card-body">
+                            <h4 class="menu-card-title">Pani Puri</h4>
+                            <p class="menu-card-desc">Crispy hollow puris filled with spicy tangy water, mashed potatoes, chickpeas, and chutneys for a burst of flavors.</p>
+                            <p class="menu-card-price">$8.99</p>
+                            <button class="add-to-cart-btn">Add to Order</button>
+                         </div>
+                </div>
+                <div class="menu-card">
+                    <img src="image/idli_sambar_chutney.jpeg" alt="Idli with Sambar" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Idli with Sambar</h4>
+                        <p class="menu-card-desc">Soft steamed rice cakes served with spicy lentil sambar and fresh coconut chutney – a healthy South Indian classic.</p>
+                        <p class="menu-card-price">$9.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="image/medu_vada_sambar.jpeg" alt="Medu Vada with Sambar" class="menu-card-img">
+                    <div class="menu-card-body">
+                     <h4 class="menu-card-title">Medu Vada with Sambar</h4>
+                     <p class="menu-card-desc">Crispy fried lentil doughnuts served with spicy sambar and fresh chutneys – a popular South Indian delicacy.</p>
+                     <p class="menu-card-price">$9.99</p>
+                     <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="image/maggi_noodles.jpeg" alt="Maggi Noodles" class="menu-card-img">
+                    <div class="menu-card-body">
+                    <h4 class="menu-card-title">Maggi Noodles</h4>
+                    <p class="menu-card-desc">Delicious instant noodles cooked with vegetables and spices, a quick and tasty favorite.</p>
+                     <p class="menu-card-price">$9.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+
+                <div class="menu-card">
+                    <img src="image/Chicken 65!.jpeg" alt="Chicken 65!" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Chicken 65</h4>
+                        <p class="menu-card-desc">Spicy deep-fried chicken bites</p>
+                        <p class="menu-card-price">$9.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/Vegetable Pakora.jpeg" alt="Pakora" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Vegetable Pakora</h4>
+                        <p class="menu-card-desc">Mixed vegetables dipped in chickpea batter and fried</p>
+                        <p class="menu-card-price">$6.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Courses - Vegetarian -->
+        <div id="main-courses" class="menu-category">
+            <h3 class="category-title"><i class="fas fa-carrot"></i> Vegetarian Main Courses</h3>
+            <div class="menu-cards">
+                <div class="menu-card">
+                    <img src="image/🥘 Paneer Butter Masala.jpeg" alt="Paneer Butter Masala" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Paneer Butter Masala</h4>
+                        <p class="menu-card-desc">Cottage cheese in rich tomato and cream gravy</p>
+                        <p class="menu-card-price">$14.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                       <img src="image/Chana Masala.jpeg" alt="Chana Masala" class="menu-card-img">
+                       <div class="menu-card-body">
+                        <h4 class="menu-card-title">Chana Masala</h4>
+                        <p class="menu-card-desc">Chickpeas cooked in spicy onion-tomato gravy</p>
+                        <p class="menu-card-price">$12.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/Malai Kofta.jpeg" alt="Malai Kofta" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Malai Kofta</h4>
+                        <p class="menu-card-desc">Vegetable balls in creamy tomato gravy</p>
+                      <p class="menu-card-price">$13.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="image/Baingan Bharta (Roasted Eggplant Mash).jpeg" alt="Baingan Bharta" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Baingan Bharta</h4>
+                        <p class="menu-card-desc">Smoked eggplant mashed with spices</p>
+                        <p class="menu-card-price">$11.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Main Courses - Non-Vegetarian -->
+        <div id="non-veg-main" class="menu-category">
+            <h3 class="category-title"><i class="fas fa-drumstick-bite"></i> Non-Vegetarian Main Courses</h3>
+            <div class="menu-cards">
+                <div class="menu-card">
+                    <img src="image/chicken  biryani.jpeg" alt="Chicken Biryani" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Chicken Biryani</h4>
+                        <p class="menu-card-desc">Aromatic basmati rice cooked with tender chicken, saffron, and traditional spices, served with raita.</p>
+                        <p class="menu-card-price">$14.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+                <div class="menu-card">
+                    <img src="image/Creamy butter chicken.jpeg" alt="Creamy Butter Chicken" class="menu-card-img">
+                    <div class="menu-card-body">
+                    <h4 class="menu-card-title">Creamy Butter Chicken</h4>
+                    <p class="menu-card-desc">Tender chicken cooked in a rich, creamy tomato-based gravy, flavored with butter and aromatic spices.</p>
+                    <p class="menu-card-price">$16.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                        
+
+                <div class="menu-card">
+                    <img src="image/Chicken Tikka Masala.jpeg" alt="Chicken Tikka Masala" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Chicken Tikka Masala</h4>
+                        <p class="menu-card-desc">Grilled chicken in creamy tomato sauce</p>
+                        <p class="menu-card-price">$15.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/Lamb Rogan Josh.jpeg" alt="Lamb Rogan Josh" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Lamb Rogan Josh</h4>
+                        <p class="menu-card-desc">Lamb cooked in aromatic Kashmiri spices</p>
+                        <p class="menu-card-price">$18.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/Tandoori Fish Curry Recipe by SooperChef (Winter Special Recipes).jpeg" alt="Fish Curry" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Fish Curry</h4>
+                        <p class="menu-card-desc">Fish cooked in spicy coconut gravy</p>
+                        <p class="menu-card-price">$17.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Breads -->
+        <div id="breads" class="menu-category">
+            <h3 class="category-title"><i class="fas fa-bread-slice"></i> Indian Breads</h3>
+            <div class="menu-cards">
+                <div class="menu-card">
+                    <img src="image/Naan.jpeg" alt="Naan" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Naan</h4>
+                        <p class="menu-card-desc">Soft leavened bread baked in tandoor</p>
+                        <p class="menu-card-price">$3.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/Phulka Roti Phulka Chappati .jpeg" alt="Roti" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Roti/Chapati</h4>
+                        <p class="menu-card-desc">Whole wheat flatbread</p>
+                        <p class="menu-card-price">$2.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/Paratha .jpeg" alt="Paratha" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Paratha</h4>
+                        <p class="menu-card-desc">Flaky layered flatbread</p>
+                        <p class="menu-card-price">$4.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/Kulcha_ Indian Flat Bread.jpeg" alt="Kulcha" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Kulcha</h4>
+                        <p class="menu-card-desc">Leavened bread with various fillings</p>
+                        <p class="menu-card-price">$5.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rice Dishes -->
+        <div id="rice-dishes" class="menu-category">
+            <h3 class="category-title"><i class="fas fa-utensil-spoon"></i> Rice Dishes</h3>
+            <div class="menu-cards">
+                <div class="menu-card">
+                    <img src="image/chicken biryani .jpeg" alt="Biryani" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Chicken Biryani</h4>
+                        <p class="menu-card-desc">Fragrant rice with chicken and spices</p>
+                        <p class="menu-card-price">$14.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/vegtable  biryani.jpeg" alt="Vegetable Biryani" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Vegetable Biryani</h4>
+                        <p class="menu-card-desc">Fragrant rice with mixed vegetables</p>
+                        <p class="menu-card-price">$12.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/Vegetable Pulao - Instant Pot Pulao.jpeg" alt="Pulao" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Vegetable Pulao</h4>
+                        <p class="menu-card-desc">Mildly spiced rice with vegetables</p>
+                        <p class="menu-card-price">$10.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/jeera Rice.jpeg" alt="Jeera Rice" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Jeera Rice</h4>
+                        <p class="menu-card-desc">Basmati rice tempered with cumin seeds</p>
+                        <p class="menu-card-price">$8.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Desserts -->
+        <div id="desserts" class="menu-category">
+            <h3 class="category-title"><i class="fas fa-ice-cream"></i> Desserts</h3>
+            <div class="menu-cards">
+                <div class="menu-card">
+                    <img src="image/Gulab%20Jamun.jpeg" alt="Gulab Jamun" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Gulab Jamun</h4>
+                        <p class="menu-card-desc">Soft milk balls in sugar syrup</p>
+                        <p class="menu-card-price">$6.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/Rasmalai.jpeg" alt="Rasmalai" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Rasmalai</h4>
+                        <p class="menu-card-desc">Cheese patties in sweetened milk</p>
+                        <p class="menu-card-price">$7.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/Ghevar Recipe-Indian Sweet.jpeg" alt="Ghevar" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Ghevar</h4>
+                        <p class="menu-card-desc">Rice pudding with nuts and cardamom</p>
+                        <p class="menu-card-price">$5.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+            </div>
+        </div>
+        
+       <div class="menu-card">
+                    <img src="image/Jalebi.jpeg" alt="Jalebi" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Jalebi</h4>
+                        <p class="menu-card-desc">Crispy swirls in sugar syrup</p>
+                        <p class="menu-card-price">$4.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Drinks Menu Section -->
+<div id="drinks" class="menu-category">
+  <h2 class="category-title"><i class="fas fa-glass-martini-alt"></i> Drinks</h2>
+  <div class="menu-cards">
+
+  <!-- Soft Drinks -->
+  <div class="menu-card">
+    <img src="image/Lemon Soda Recipe.jpeg" alt="Lemon Soda" class="menu-card-img">
+    <div class="menu-card-body">
+      <h4 class="menu-card-title">Lemon Soda</h4>
+      <p class="menu-card-desc">Refreshing still or soda water</p>
+      <p class="menu-card-price">40/30</p>
+    </div>
+  </div>
+
+  <div class="menu-card">
+    <img src="image/download.jpeg" alt="Coca Cola, Sprite, Fanta" class="menu-card-img">
+    <div class="menu-card-body">
+      <h4 class="menu-card-title">Coca Cola, Coke Zero, Sprite, Fanta</h4>
+      <p class="menu-card-desc">Chilled soft drinks to refresh you</p>
+      <p class="menu-card-price">50</p>
+    </div>
+  </div>
+
+  <div class="menu-card">
+    <img src="image/Soda Tonic Au Citron Schweppes.jpeg" alt="Schweppes Tonic or Lemon" class="menu-card-img">
+    <div class="menu-card-body">
+      <h4 class="menu-card-title">Soda Tonic Au Citron Schweppes</h4>
+      <p class="menu-card-desc">Crisp tonic or lemon soda</p>
+      <p class="menu-card-price">50</p>
+    </div>
+  </div>
+
+  <div class="menu-card">
+    <img src="image/Peach Iced Tea.jpeg" alt="Ice Tea Lemon or Peach" class="menu-card-img">
+    <div class="menu-card-body">
+      <h4 class="menu-card-title">Peach Iced Tea</h4>
+      <p class="menu-card-desc">Cool iced tea with peach</p>
+      <p class="menu-card-price">50</p>
+    </div>
+  </div>
+
+  <!-- Fruit Juices -->
+  <div class="menu-card">
+    <img src="image/Summertime refreshment.jpeg" alt="Fruit Juices" class="menu-card-img">
+    <div class="menu-card-body">
+      <h4 class="menu-card-title">Fruit Juice</h4>
+      <p class="menu-card-desc">Orange, Apple, Pineapple</p>
+      <p class="menu-card-price">50</p>
+    </div>
+  </div>
+
+  <!-- Fruit Shakes -->
+  <div class="menu-card">
+    <img src="image/Free Colorful smoothie lineup Image _ Download at StockCake.jpeg" alt="Fruit Shakes" class="menu-card-img">
+    <div class="menu-card-body">
+      <h4 class="menu-card-title">Fruit Shake</h4>
+      <p class="menu-card-desc">Mango, Watermelon, Pineapple, Orange</p>
+      <p class="menu-card-price">50</p>
+    </div>
+  </div>
+
+  <!-- Beers -->
+  <div class="menu-card">
+    <img src="image/Beer Heineken.jpeg" alt="Beers" class="menu-card-img">
+    <div class="menu-card-body">
+      <h4 class="menu-card-title">Beers</h4>
+      <p class="menu-card-desc">Singha, Chang, Leo (70) | Heineken (100) | San Miguel (100)</p>
+    </div>
+  </div>
+
+  <!-- Wine -->
+  <div class="menu-card">
+    <img src="image/Glas Wein-Fotos – Lade kostenlose, hochwertige Bilder herunter _ Freepik.jpeg" alt="Red or White Wine" class="menu-card-img">
+    <div class="menu-card-body">
+      <h4 class="menu-card-title">Wine</h4>
+      <p class="menu-card-desc">Choice of Red or White Wine</p>
+      <p class="menu-card-price">100</p>
+    </div>
+  </div>
+  </div>
+</div>
+
+        <!-- Beverages -->
+        <div id="beverages" class="menu-category">
+            <h3 class="category-title"><i class="fas fa-glass-martini-alt"></i> Beverages</h3>
+            <div class="menu-cards">
+                <div class="menu-card">
+                    <img src="image/Masala Chai Spice Blend Recipe.jpeg" alt="Masala Chai" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Masala Chai</h4>
+                        <p class="menu-card-desc">Spiced Indian tea</p>
+                        <p class="menu-card-price">$3.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/🍹 One Juice to One City_ Round Rock, Texas - Mango Coconut Frost 🥭🥥🍹❄️.jpeg" alt="Lassi" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Mango Lassi</h4>
+                        <p class="menu-card-desc">Yogurt drink with mango</p>
+                        <p class="menu-card-price">$4.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/Shikanji (Nimbu Pani) 🍋_🟩.jpeg" alt="Nimbu Pani" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Nimbu Pani</h4>
+                        <p class="menu-card-desc">Fresh lemonade with spices</p>
+                        <p class="menu-card-price">$3.49</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+
+                <div class="menu-card">
+                    <img src="image/Creamy Almond Delight_ A Refreshing Take on Traditional Badam Milk.jpeg" alt="Badam Milk" class="menu-card-img">
+                    <div class="menu-card-body">
+                        <h4 class="menu-card-title">Badam Milk</h4>
+                        <p class="menu-card-desc">Almond milk with saffron</p>
+                        <p class="menu-card-price">$5.99</p>
+                        <button class="add-to-cart-btn">Add to Order</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Order/Contact Form Section -->
+    <section id="order-form" class="menu-category">
+        <h2 class="section-title">Order Your Favorite Food</h2>
+        <form class="order-form" autocomplete="on">
+            <div class="row">
+                <div>
+                    <label for="customer-name">Name</label>
+                    <input type="text" id="customer-name" name="customer-name" required placeholder="Your Name">
+                </div>
+                <div>
+                    <label for="customer-phone">Phone</label>
+                    <input type="tel" id="customer-phone" name="customer-phone" required placeholder="Your Phone Number">
+                </div>
+            </div>
+
+            <label for="message">Message (optional)</label>
+            <textarea id="message" name="message" rows="3" placeholder="Any special requests?"></textarea>
+            <div class="text-center">
+                <button type="submit" class="btn">Place Order</button>
+            </div>
+        </form>
+        <div class="search-container">
+    <input type="text" id="search-box" placeholder="Search Food Item">
+    <button onclick="searchFood()">🔍</button>
+</div>
+
+<label for="food-item">Select Food Item</label>
+<select id="food-item" name="food-item" onchange="document.getElementById('search-box').value=this.value">
+    <option value="">-- Choose an item --</option>
+    <option value="Samosa">Samosa</option>
+    <option value="Paneer Tikka Roll">Paneer Tikka Roll</option>
+    <option value="Paneer Cheese Vada Pav">Paneer Cheese Vada Pav</option>
+    <option value="Chicken 65">Chicken 65</option>
+    <option value="Vegetable Pakora">Vegetable Pakora</option>
+    <option value="Paneer Butter Masala">Paneer Butter Masala</option>
+    <option value="Chana Masala">Chana Masala</option>
+    <option value="Malai Kofta">Malai Kofta</option>
+    <option value="Baingan Bharta">Baingan Bharta</option>
+    <option value="Butter Chicken">Butter Chicken</option>
+    <option value="Chicken Tikka Masala">Chicken Tikka Masala</option>
+    <option value="Lamb Rogan Josh">Lamb Rogan Josh</option>
+    <option value="Fish Curry">Fish Curry</option>
+    <option value="Naan">Naan</option>
+    <option value="Roti/Chapati">Roti/Chapati</option>
+    <option value="Paratha">Paratha</option>
+    <option value="Kulcha">Kulcha</option>
+    <option value="Chicken Biryani">Chicken Biryani</option>
+    <option value="Vegetable Biryani">Vegetable Biryani</option>
+    <option value="Vegetable Pulao">Vegetable Pulao</option>
+    <option value="Jeera Rice">Jeera Rice</option>
+    <option value="Gulab Jamun">Gulab Jamun</option>
+    <option value="Rasmalai">Rasmalai</option>
+    <option value="Kheer">Kheer</option>
+    <option value="Jalebi">Jalebi</option>
+    <option value="Masala Chai">Masala Chai</option>
+    <option value="Mango Lassi">Mango Lassi</option>
+    <option value="Nimbu Pani">Nimbu Pani</option>
+    <option value="Badam Milk">Badam Milk</option>
+</select>
+
+<div id="result"></div>
+
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="menu-category">
+        <h2 class="section-title">Contact Us</h2>
+        <div class="contact-info">
+            <div class="contact-item">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Address</h3>
+                <p>123 Spice Street, Food District</p>
+                <p>Mumbai, India 400001</p>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-phone"></i>
+                <h3>Phone</h3>
+                <p>+91 123-456-7890</p>
+                <p>+1 (555) 123-4567</p>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-envelope"></i>
+                <h3>Email</h3>
+                <p>info@spicegarden.com</p>
+                <p>reservations@spicegarden.com</p>
+            </div>
+            <div class="contact-item">
+                <i class="fas fa-clock"></i>
+                <h3>Hours</h3>
+                <p>Monday-Sunday: 11:00 AM - 11:00 PM</p>
+                <p>Open 7 days a week</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal">
+        <div id="cart-modal-content">
+            <button id="close-cart-btn" onclick="hideCart()">×</button>
+            <h2>Your Shopping Cart</h2>
+            <div id="cart-items">
+                <!-- Cart items will be populated here -->
+            </div>
+            <div id="cart-total">Total: ₹0.00</div>
+            <div class="cart-actions">
+                <button id="clear-cart-btn" onclick="clearCart()">Clear Cart</button>
+                <button id="checkout-btn" onclick="checkout()">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 Spice Garden. All rights reserved.</p>
+        <p>Authentic Indian Cuisine Since 1995</p>
+    </footer>
+</body>
+</html>

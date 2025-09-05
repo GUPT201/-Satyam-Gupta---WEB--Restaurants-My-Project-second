@@ -1,0 +1,2 @@
+# -Satyam-Gupta---WEB--Restaurants-My-Project-second
+. Usage  Start the server using npm start.  Runs on http://localhost:3002  by default. Project Structure  server.js – Main Node.js server file.  index.html – Restaurant homepage with menu &amp; order form.  package.json – Dependencies and scripts.  public/ – CSS, JavaScript, frontend assets.  image/ – Contains food images.  README.md – Documentation
